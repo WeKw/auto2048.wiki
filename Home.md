@@ -6,4 +6,4 @@
 
 - You can write robot or AI for auto2048. We welcome you to submit an algorithm.
 
-- The way to submit is in this.
+- The way to submit is in [this](https://github.com/WeKw/auto2048/wiki/Submit-robot).
