@@ -36,3 +36,31 @@ int test(int x);
 int test();
 int step(int x, int data[4][4]);
 ```
+
+1. The function to run the step
+   ```cpp
+   void solve(int x, int data[4][4], int &score);
+   ```
+	1. `int x`: the direction you give
+	2. `int data[4][4]`: the data you give
+	3. `int &score`: add the score you get
+
+2. The function to test a direction
+   ```cpp
+   int test(int x);
+   ```
+	1. `int x`: the direction on 2048
+	2. return `int`: if the data changed
+
+3. The function to test all directions
+   ```cpp
+   int test();
+   ```
+	1. return `int`: if it has a direction can make data change
+
+4. The function to test the step
+   ```cpp
+   int step(int x, int data[4][4]);
+   ```
+	1. return `int` & 1: if it has the direction can make data change
+	2. return `int` & ~1: the score added
