@@ -11,7 +11,9 @@
 
 ```cpp
 #include "api.hpp"
+namespace robotname {
 int solve(int data[4][4]) { /* some code */ }
+} // namespace robotname
 ```
 
 ### Declartion
@@ -19,9 +21,10 @@ int solve(int data[4][4]) { /* some code */ }
 - The declaration of the main function you should write is:
 
 ```cpp
-int solve(int data[4][4]);
+int robotname::solve(int data[4][4]);
 ```
 
+- The namespace `robotname` should be named with your robot's name
 - The array `data` is the numbers on 2048
 - `(int)(1)` is refered to 2; `(int)(2)` is refered to 4; ...; `(int)(n)` is refered to (1 << n); ...
 - The return type is: 0->up, 1->right, 2->down, 3->left.
