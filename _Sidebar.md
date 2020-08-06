@@ -1,3 +1,5 @@
 ## [WeKw](https://github.com/WeKw) / [auto2048](https://github.com/WeKw/auto2048)
 
-A 2048 game with robot playing
+### [Home](https://github.com/WeKw/auto2048/wiki)
+
+### [Submit robot](https://github.com/WeKw/auto2048/wiki/Submit-robot)
